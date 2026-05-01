@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ruva Luxe Salon — Where Luxury Meets Beauty</title>
+  <meta name="description" content="Ruva Luxe Salon — an exclusive luxury salon for the modern woman. Expert hair, nails, skincare and bridal services in an opulent setting."/>
+  <link rel="stylesheet" href="styles/main.css"/>
+  <link rel="stylesheet" href="styles/components.css"/>
+  <link rel="stylesheet" href="styles/animations.css"/>
+  <link rel="stylesheet" href="styles/pages.css"/>
+</head>
+<body>
+
+<!-- ══════════ NAVBAR ══════════ -->
+<nav class="navbar" id="navbar">
+  <a href="#home" class="navbar-logo" data-page="home">
+    Ruva
+    <span>Luxe Salon</span>
+  </a>
+  <div class="navbar-links">
+    <a href="#home"     data-page="home"     class="active">Home</a>
+    <a href="#services" data-page="services">Services</a>
+    <a href="#gallery"  data-page="gallery">Gallery</a>
+    <a href="#contact"  data-page="contact">Contact</a>
+    <a href="#" class="btn btn-primary btn-sm navbar-book" data-booking="true">Book Now</a>
+  </div>
+  <button class="hamburger" id="hamburger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Nav -->
+<nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+  <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close menu">✕</button>
+  <a href="#home"     data-page="home">Home</a>
+  <a href="#services" data-page="services">Services</a>
+  <a href="#gallery"  data-page="gallery">Gallery</a>
+  <a href="#contact"  data-page="contact">Contact</a>
+  <a href="#" class="btn btn-primary" data-booking="true" style="margin-top:12px;">Book Now</a>
+</nav>
+
+<!-- ══════════════════════════════════════════
+     PAGE: HOME
+══════════════════════════════════════════ -->
+<section class="page-section" id="page-home">
+
+  <!-- Hero -->
+  <div class="hero" id="hero">
+    <div class="hero-bg" style="background-image:url('assets/images/hero.png')"></div>
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <span>Est. 2018 · Mumbai, India</span>
+        </div>
+        <h1>Where Luxury<br/><em>Meets Beauty</em></h1>
+        <p class="hero-subtitle">Indulge in an unparalleled salon experience crafted for the discerning woman — where every visit is a ritual of elegance.</p>
+        <div class="hero-actions">
+          <a href="#" class="btn btn-primary btn-lg" data-booking="true">
+            <span>Book an Appointment</span>
+          </a>
+          <a href="#services" class="btn btn-ghost" data-page="services">Explore Services</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Discover</span>
+      <div class="hero-scroll-line"></div>
+    </div>
+  </div>
+
+  <!-- Marquee -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <div class="marquee-item">Award-Winning Stylists</div>
+      <div class="marquee-item">Premium Products Only</div>
+      <div class="marquee-item">Bridal Specialists</div>
+      <div class="marquee-item">Hair · Nails · Skin · Bridal</div>
+      <div class="marquee-item">Est. 2018</div>
+      <div class="marquee-item">Mumbai's Finest Salon</div>
+      <div class="marquee-item">Award-Winning Stylists</div>
+      <div class="marquee-item">Premium Products Only</div>
+      <div class="marquee-item">Bridal Specialists</div>
+      <div class="marquee-item">Hair · Nails · Skin · Bridal</div>
+      <div class="marquee-item">Est. 2018</div>
+      <div class="marquee-item">Mumbai's Finest Salon</div>
+    </div>
+  </div>
+
+  <!-- About -->
+  <section class="section about-section">
+    <div class="container">
+      <div class="grid-2">
+        <div class="about-image-wrap reveal">
+          <img src="assets/images/about.png" alt="Ruva Luxe Salon interior" loading="lazy"/>
+          <div class="about-badge">
+            <span class="about-badge-year">8</span>
+            <span class="about-badge-text">Years of<br/>Excellence</span>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-2">
+          <span class="section-label">Our Story</span>
+          <h2>Crafted for the<br/><em>Modern Woman</em></h2>
+          <div class="gold-divider"><span>Ruva Luxe</span></div>
+          <p>Ruva Luxe was born from a singular vision — to create a sanctuary where every woman feels celebrated. Founded in 2018, we have grown into Mumbai's most sought-after luxury salon, blending artisanal technique with world-class products.</p>
+          <p style="margin-top:16px;">Our team of master stylists and beauty specialists bring years of global training to every appointment, ensuring results that are nothing short of extraordinary.</p>
+          <div class="about-stats" style="margin-top:36px;">
+            <div class="stat">
+              <div class="stat-num">12K+</div>
+              <div class="stat-label">Happy Clients</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num">18</div>
+              <div class="stat-label">Expert Artists</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num">4.9★</div>
+              <div class="stat-label">Avg Rating</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Services -->
+  <section class="section section--warm">
+    <div class="container">
+      <div class="text-center reveal">
+        <span class="section-label">What We Offer</span>
+        <h2>Signature Services</h2>
+        <div class="gold-divider" style="justify-content:center;"><span>Excellence</span></div>
+        <p style="max-width:520px;margin:0 auto;">Each service is a carefully curated ritual, performed by specialists who are passionate about your beauty.</p>
+      </div>
+      <div class="grid-3" style="margin-top:56px;">
+        <div class="card service-card reveal reveal-delay-1">
+          <div class="service-card-img-wrap">
+            <img class="service-card-img" src="assets/images/service-hair.png" alt="Hair Services"/>
+          </div>
+          <div class="service-card-body">
+            <div class="service-card-tag">Hair</div>
+            <h4>Colour & Style</h4>
+            <p>From balayage to bold transformations — our colour artists deliver salon-worthy results every time.</p>
+            <a href="#services" class="btn btn-outline btn-sm" data-page="services">View All</a>
+          </div>
+          <div class="service-card-footer">
+            <span class="service-price">From ₹1,800</span>
+            <span class="service-duration">60–120 min</span>
+          </div>
+        </div>
+        <div class="card service-card reveal reveal-delay-2">
+          <div class="service-card-img-wrap">
+            <img class="service-card-img" src="assets/images/service-nails.png" alt="Nail Services"/>
+          </div>
+          <div class="service-card-body">
+            <div class="service-card-tag">Nails</div>
+            <h4>Nail Artistry</h4>
+            <p>Luxury manicures and creative nail art that express your individuality with precision and care.</p>
+            <a href="#services" class="btn btn-outline btn-sm" data-page="services">View All</a>
+          </div>
+          <div class="service-card-footer">
+            <span class="service-price">From ₹900</span>
+            <span class="service-duration">45–90 min</span>
+          </div>
+        </div>
+        <div class="card service-card reveal reveal-delay-3">
+          <div class="service-card-img-wrap">
+            <img class="service-card-img" src="assets/images/service-bridal.png" alt="Bridal Services"/>
+          </div>
+          <div class="service-card-body">
+            <div class="service-card-tag">Bridal</div>
+            <h4>Bridal Couture</h4>
+            <p>Your wedding day deserves the finest. Our bridal specialists create timeless looks for your perfect moment.</p>
+            <a href="#services" class="btn btn-outline btn-sm" data-page="services">View All</a>
+          </div>
+          <div class="service-card-footer">
+            <span class="service-price">From ₹8,000</span>
+            <span class="service-duration">3–5 hours</span>
+          </div>
+        </div>
+      </div>
+      <div class="text-center" style="margin-top:48px;">
+        <a href="#services" class="btn btn-primary" data-page="services">View All Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section section--dark">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:48px;">
+        <span class="section-label">Client Love</span>
+        <h2>What Our Guests Say</h2>
+        <div class="gold-divider" style="justify-content:center;"><span>Reviews</span></div>
+      </div>
+      <div class="testimonials-track-wrap reveal">
+        <div class="testimonials-track">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"Ruva Luxe is unlike any salon I've been to. The attention to detail, the warm ambiance, and my stylist Priya's talent — simply incomparable."</p>
+            <div class="testimonial-author">
+              <div style="width:44px;height:44px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;font-family:var(--font-heading);font-size:1.2rem;color:var(--espresso-dark);font-weight:600;flex-shrink:0;">A</div>
+              <div>
+                <div class="testimonial-name">Aanya Sharma</div>
+                <div class="testimonial-meta">Regular Client · Hair & Colour</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"I got my bridal look done here and it was beyond my dreams. They understood my vision perfectly and the result was absolutely stunning."</p>
+            <div class="testimonial-author">
+              <div style="width:44px;height:44px;border-radius:50%;background:var(--muted-rose);display:flex;align-items:center;justify-content:center;font-family:var(--font-heading);font-size:1.2rem;color:var(--espresso-dark);font-weight:600;flex-shrink:0;">R</div>
+              <div>
+                <div class="testimonial-name">Rhea Kapoor</div>
+                <div class="testimonial-meta">Bridal Client · Dec 2025</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"The nail art here is world-class. I've visited salons across London and Dubai — Ruva Luxe holds its own beautifully."</p>
+            <div class="testimonial-author">
+              <div style="width:44px;height:44px;border-radius:50%;background:var(--gold-pale);display:flex;align-items:center;justify-content:center;font-family:var(--font-heading);font-size:1.2rem;color:var(--espresso-dark);font-weight:600;flex-shrink:0;">N</div>
+              <div>
+                <div class="testimonial-name">Nisha Menon</div>
+                <div class="testimonial-meta">Regular Client · Nails & Skin</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"Every visit feels like a retreat. From the moment I walk in, I'm treated like royalty. The team remembers my preferences every single time."</p>
+            <div class="testimonial-author">
+              <div style="width:44px;height:44px;border-radius:50%;background:var(--rose-pale);display:flex;align-items:center;justify-content:center;font-family:var(--font-heading);font-size:1.2rem;color:var(--espresso-dark);font-weight:600;flex-shrink:0;">M</div>
+              <div>
+                <div class="testimonial-name">Meera Iyer</div>
+                <div class="testimonial-meta">Member · Gold Tier</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonials-controls">
+        <button class="testimonials-btn" id="testimPrev" aria-label="Previous">&#8592;</button>
+        <button class="testimonials-btn" id="testimNext" aria-label="Next">&#8594;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Strip -->
+  <section class="section section--warm">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:40px;">
+        <span class="section-label">Our Work</span>
+        <h2>A Glimpse of <em>Ruva</em></h2>
+        <div class="gold-divider" style="justify-content:center;"><span>Gallery</span></div>
+      </div>
+      <div class="gallery-grid reveal">
+        <div class="gallery-item tall" data-src="assets/images/gallery-1.png">
+          <img src="assets/images/gallery-1.png" alt="Hair transformation"/>
+          <div class="gallery-overlay"><h5>Caramel Balayage</h5><span>Hair Colour</span></div>
+        </div>
+        <div class="gallery-item" data-src="assets/images/gallery-2.png">
+          <img src="assets/images/gallery-2.png" alt="Bridal updo"/>
+          <div class="gallery-overlay"><h5>Bridal Updo</h5><span>Bridal</span></div>
+        </div>
+        <div class="gallery-item" data-src="assets/images/gallery-3.png">
+          <img src="assets/images/gallery-3.png" alt="Nail art"/>
+          <div class="gallery-overlay"><h5>Gold Foil Nails</h5><span>Nail Art</span></div>
+        </div>
+        <div class="gallery-item" data-src="assets/images/gallery-4.png">
+          <img src="assets/images/gallery-4.png" alt="Glow treatment"/>
+          <div class="gallery-overlay"><h5>Glow Facial</h5><span>Skincare</span></div>
+        </div>
+      </div>
+      <div class="text-center" style="margin-top:40px;">
+        <a href="#gallery" class="btn btn-outline" data-page="gallery">View Full Gallery</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="section section--dark" style="padding:80px 0;">
+    <div class="container text-center">
+      <span class="section-label">Ready to Indulge?</span>
+      <h2 style="color:var(--gold-light);max-width:600px;margin:0 auto 20px;">Your Luxury Experience Awaits</h2>
+      <p style="color:var(--gold-pale);max-width:480px;margin:0 auto 40px;">Book your appointment today and step into a world of beauty, elegance, and expert care.</p>
+      <a href="#" class="btn btn-primary btn-lg" data-booking="true">Book Your Appointment</a>
+    </div>
+  </section>
+
+</section><!-- END page-home -->
+
+<!-- ══════════════════════════════════════════
+     PAGE: SERVICES
+══════════════════════════════════════════ -->
+<section class="page-section" id="page-services">
+  <div class="services-hero">
+    <div class="container">
+      <span class="section-label">Our Offerings</span>
+      <h1>Luxury <em>Services</em></h1>
+      <p>Every treatment is a ceremony. Every result, a masterpiece.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="service-tabs">
+      <button class="service-tab active" data-category="all">All</button>
+      <button class="service-tab" data-category="hair">Hair</button>
+      <button class="service-tab" data-category="nails">Nails</button>
+      <button class="service-tab" data-category="skin">Skin</button>
+      <button class="service-tab" data-category="bridal">Bridal</button>
+    </div>
+
+    <div class="services-grid">
+      <!-- HAIR -->
+      <div class="card service-card reveal" data-category="hair">
+        <div class="service-card-img-wrap"><img class="service-card-img" src="assets/images/service-hair.png" alt="Balayage"/></div>
+        <div class="service-card-body">
+          <div class="service-card-tag">Hair</div>
+          <h4>Balayage &amp; Highlights</h4>
+          <p>Sun-kissed colour blended to perfection by our master colourists using Schwarzkopf &amp; L'Oréal Professionnel.</p>
+          <a href="#" class="btn btn-outline btn-sm" data-booking="Balayage &amp; Highlights">Book Now</a>
+        </div>
+        <div class="service-card-footer"><span class="service-price">₹3,500+</span><span class="service-duration">90–150 min</span></div>
+      </div>
+      <div class="card service-card reveal reveal-delay-1" data-category="hair">
+        <div class="service-card-img-wrap"><img class="service-card-img" src="assets/images/service-hair.png" alt="Keratin"/></div>
+        <div class="service-card-body">
+          <div class="service-card-tag">Hair</div>
+          <h4>Keratin Smoothing</h4>
+          <p>Frizz-free, silky smooth results with our signature Brazilian keratin treatment. Lasts up to 4 months.</p>
+          <a href="#" class="btn btn-outline btn-sm" data-booking="Keratin Smoothing">Book Now</a>
+        </div>
+        <div class="service-card-footer"><span class="service-price">₹4,200+</span><span class="service-duration">120–180 min</span></div>
+      </div>
+      <div class="card service-card reveal reveal-delay-2" data-category="hair">
+        <div class="service-card-img-wrap"><img class="service-card-img" src="assets/images/service-hair.png" alt="Cut &amp; Style"/></div>
+        <div class="service-card-body">
+          <div class="service-card-tag">Hair</div>
+          <h4>Signature Cut &amp; Blowout</h4>
+          <p>A precision cut tailored to your face shape followed by a luxury blowout that turns heads.</p>
+          <a href="#" class="btn btn-outline btn-sm" data-booking="Signature Cut &amp; Blowout">Book Now</a>
+        </div>
+        <div class="service-card-footer"><span class="service-price">₹1,800+</span><span class="service-duration">60–90 min</span></div>
+      </div>
+
+      <!-- NAILS -->
+      <div class="card service-card reveal" data-category="nails">
+        <div class="service-card-img-wrap"><img class="service-card-img" src="assets/images/service-nails.png" alt="Gel Manicure"/></div>
+        <div class="service-card-body">
+          <div class="service-card-tag">Nails</div>
+          <h4>Luxury Gel Manicure</h4>
+          <p>Long-lasting gel colour with a flawless finish. Choose from 200+ shades including our exclusive Ruva collection.</p>
+          <a href="#" class="btn btn-outline btn-sm" data-booking="Luxury Gel Manicure">Book Now</a>
+        </div>
+        <div class="service-card-footer"><span class="service-price">₹900+</span><span class="service-duration">45–60 min</span></div>
+      </div>
+      <div class="card service-card reveal reveal-delay-1" data-category="nails">
+        <div class="service-card-img-wrap"><img class="service-card-img" src="assets/images/service-nails.png" alt="Nail Art"/></div>
+        <div class="service-card-body">
+          <div class="service-card-tag">Nails</div>
+          <h4>Bespoke Nail Art</h4>
+          <p>Intricate, hand-painted nail art designs — from delicate florals to gold foil accents.</p>
+          <a href="#" class="btn btn-outline btn-sm" data-booking="Bespoke Nail Art">Book Now</a>
+        </div>
+        <div class="service-card-footer"><span class="service-price">₹1,500+</span><span class="service-duration">60–90 min</span></div>
+      </div>
+
+      <!-- SKIN -->
+      <div class="card service-card reveal" data-category="skin">
+        <div class="service-card-img-wrap"><img class="service-card-img" src="assets/images/service-skin.png" alt="Facial"/></div>
+        <div class="service-card-body">
+          <div class="service-card-tag">Skin</div>
+          <h4>Radiance Facial</h4>
+          <p>A 90-minute luxury facial using La Mer and Dermalogica actives to reveal your most luminous skin.</p>
+          <a href="#" class="btn btn-outline btn-sm" data-booking="Radiance Facial">Book Now</a>
+        </div>
+        <div class="service-card-footer"><span class="service-price">₹2,800+</span><span class="service-duration">90 min</span></div>
+      </div>
+      <div class="card service-card reveal reveal-delay-1" data-category="skin">
+        <div class="service-card-img-wrap"><img class="service-card-img" src="assets/images/service-skin.png" alt="Gold Facial"/></div>
+        <div class="service-card-body">
+          <div class="service-card-tag">Skin</div>
+          <h4>24K Gold Infusion</h4>
+          <p>Our signature anti-ageing treatment with real 24K gold leaf and peptide serums. Pure opulence.</p>
+          <a href="#" class="btn btn-outline btn-sm" data-booking="24K Gold Infusion">Book Now</a>
+        </div>
+        <div class="service-card-footer"><span class="service-price">₹4,500+</span><span class="service-duration">90 min</span></div>
+      </div>
+
+      <!-- BRIDAL -->
+      <div class="card service-card reveal" data-category="bridal">
+        <div class="service-card-img-wrap"><img class="service-card-img" src="assets/images/service-bridal.png" alt="Bridal Package"/></div>
+        <div class="service-card-body">
+          <div class="service-card-tag">Bridal</div>
+          <h4>The Ruva Bridal Package</h4>
+          <p>Full bridal hair, makeup, nail art, and pre-bridal glow facial. A complete luxury experience for your big day.</p>
+          <a href="#" class="btn btn-outline btn-sm" data-booking="Ruva Bridal Package">Book Now</a>
+        </div>
+        <div class="service-card-footer"><span class="service-price">₹18,000+</span><span class="service-duration">Full Day</span></div>
+      </div>
+      <div class="card service-card reveal reveal-delay-1" data-category="bridal">
+        <div class="service-card-img-wrap"><img class="service-card-img" src="assets/images/service-bridal.png" alt="Bridal Trial"/></div>
+        <div class="service-card-body">
+          <div class="service-card-tag">Bridal</div>
+          <h4>Bridal Trial Session</h4>
+          <p>Rehearse your look before the big day with a full trial of hair and makeup in a relaxed, personal consultation.</p>
+          <a href="#" class="btn btn-outline btn-sm" data-booking="Bridal Trial Session">Book Now</a>
+        </div>
+        <div class="service-card-footer"><span class="service-price">₹5,500+</span><span class="service-duration">3–4 hours</span></div>
+      </div>
+    </div>
+
+    <!-- Membership Banner -->
+    <div class="membership-banner reveal" style="margin-bottom:80px;">
+      <div>
+        <span class="section-label">Exclusive Membership</span>
+        <h3>The Ruva Gold Circle</h3>
+        <p>Join our exclusive loyalty programme and enjoy priority booking, complimentary treatments, bespoke gifts, and members-only events throughout the year.</p>
+        <div class="membership-perks">
+          <div class="perk">Priority Booking</div>
+          <div class="perk">20% Off All Services</div>
+          <div class="perk">Monthly Gift</div>
+          <div class="perk">Exclusive Events</div>
+        </div>
+      </div>
+      <div>
+        <a href="#" class="btn btn-primary" data-booking="true">Enquire Now</a>
+      </div>
+    </div>
+  </div>
+</section><!-- END page-services -->
+
+<!-- ══════════════════════════════════════════
+     PAGE: GALLERY
+══════════════════════════════════════════ -->
+<section class="page-section" id="page-gallery">
+  <div class="gallery-page-hero">
+    <div class="container">
+      <span class="section-label">Portfolio</span>
+      <h1>Our <em>Gallery</em></h1>
+      <p style="color:var(--gold-pale);margin-top:12px;">A curated glimpse of the transformations that unfold within our walls.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="gallery-filter-bar">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="hair">Hair</button>
+      <button class="filter-btn" data-filter="nails">Nails</button>
+      <button class="filter-btn" data-filter="bridal">Bridal</button>
+      <button class="filter-btn" data-filter="skin">Skin</button>
+    </div>
+
+    <div class="gallery-masonry">
+      <div class="gallery-item" data-category="hair" data-src="assets/images/gallery-1.png">
+        <img src="assets/images/gallery-1.png" alt="Caramel Balayage" loading="lazy"/>
+        <div class="gallery-overlay"><h5>Caramel Balayage</h5><span>Hair Colour</span></div>
+      </div>
+      <div class="gallery-item" data-category="bridal" data-src="assets/images/gallery-2.png">
+        <img src="assets/images/gallery-2.png" alt="Bridal Updo" loading="lazy"/>
+        <div class="gallery-overlay"><h5>Pearl Bridal Updo</h5><span>Bridal</span></div>
+      </div>
+      <div class="gallery-item" data-category="nails" data-src="assets/images/gallery-3.png">
+        <img src="assets/images/gallery-3.png" alt="Gold Nail Art" loading="lazy"/>
+        <div class="gallery-overlay"><h5>Gold Foil Nails</h5><span>Nail Art</span></div>
+      </div>
+      <div class="gallery-item" data-category="skin" data-src="assets/images/gallery-4.png">
+        <img src="assets/images/gallery-4.png" alt="Glow Facial" loading="lazy"/>
+        <div class="gallery-overlay"><h5>Radiance Glow</h5><span>Skincare</span></div>
+      </div>
+      <div class="gallery-item" data-category="hair" data-src="assets/images/service-hair.png">
+        <img src="assets/images/service-hair.png" alt="Hair Styling" loading="lazy"/>
+        <div class="gallery-overlay"><h5>Silk Blowout</h5><span>Hair Styling</span></div>
+      </div>
+      <div class="gallery-item" data-category="bridal" data-src="assets/images/service-bridal.png">
+        <img src="assets/images/service-bridal.png" alt="Bridal Makeup" loading="lazy"/>
+        <div class="gallery-overlay"><h5>Bridal Couture</h5><span>Bridal</span></div>
+      </div>
+      <div class="gallery-item" data-category="nails" data-src="assets/images/service-nails.png">
+        <img src="assets/images/service-nails.png" alt="Nails" loading="lazy"/>
+        <div class="gallery-overlay"><h5>Luxury Manicure</h5><span>Nails</span></div>
+      </div>
+      <div class="gallery-item" data-category="skin" data-src="assets/images/service-skin.png">
+        <img src="assets/images/service-skin.png" alt="Skincare" loading="lazy"/>
+        <div class="gallery-overlay"><h5>Gold Infusion</h5><span>Skincare</span></div>
+      </div>
+    </div>
+
+    <div class="text-center" style="padding-bottom:80px;">
+      <p style="color:var(--text-light);margin-bottom:24px;">Love what you see? Book your own transformation.</p>
+      <a href="#" class="btn btn-primary" data-booking="true">Book an Appointment</a>
+    </div>
+  </div>
+</section><!-- END page-gallery -->
+
+
+<!-- ══════════════════════════════════════════
+     PAGE: CONTACT
+══════════════════════════════════════════ -->
+<section class="page-section" id="page-contact">
+  <div class="contact-hero">
+    <div class="container">
+      <span class="section-label">Get In Touch</span>
+      <h1>Visit <em>Ruva Luxe</em></h1>
+      <p>We would love to welcome you. Book online or call us directly.</p>
+    </div>
+  </div>
+  <section class="section">
+    <div class="container">
+      <div class="contact-layout">
+        <div class="contact-form-wrap reveal">
+          <h3>Send Us a Message</h3>
+          <p>We typically respond within 2 hours during salon hours.</p>
+          <form id="contactForm" onsubmit="event.preventDefault();document.getElementById('formSuccess').style.display='block';this.reset();">
+            <div class="grid-2" style="gap:16px;">
+              <div class="form-group"><label for="cName">Full Name</label><input id="cName" type="text" placeholder="Your name" required/></div>
+              <div class="form-group"><label for="cPhone">Phone</label><input id="cPhone" type="tel" placeholder="+91 98000 00000"/></div>
+            </div>
+            <div class="form-group"><label for="cEmail">Email Address</label><input id="cEmail" type="email" placeholder="you@email.com"/></div>
+            <div class="form-group"><label for="cService">Interested In</label>
+              <select id="cService">
+                <option value="">Select a service…</option>
+                <option>Hair Colour &amp; Styling</option>
+                <option>Nail Artistry</option>
+                <option>Skincare &amp; Facials</option>
+                <option>Bridal Package</option>
+                <option>Gold Circle Membership</option>
+                <option>General Enquiry</option>
+              </select>
+            </div>
+            <div class="form-group"><label for="cMsg">Message</label><textarea id="cMsg" placeholder="Tell us about your ideal appointment or ask us anything…"></textarea></div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">Send Message</button>
+            <div id="formSuccess" style="display:none;margin-top:16px;background:var(--warm-white);border:1px solid var(--gold);border-radius:4px;padding:16px;text-align:center;color:var(--gold-deep);font-family:var(--font-heading);font-size:1.1rem;">
+              ✦ Thank you! We will be in touch very soon.
+            </div>
+          </form>
+        </div>
+        <div class="contact-info-wrap reveal reveal-delay-2">
+          <h3>Salon Information</h3>
+          <div class="info-box"><div class="info-icon">📍</div><div><h5>Address</h5><p>12, Silk House, Linking Road<br/>Bandra West, Mumbai — 400050</p></div></div>
+          <div class="info-box"><div class="info-icon">📞</div><div><h5>Phone</h5><p>+91 98765 43210</p><p>+91 22 2640 0000</p></div></div>
+          <div class="info-box"><div class="info-icon">✉️</div><div><h5>Email</h5><p>hello@ruvaluxe.com</p></div></div>
+          <h5 style="font-family:var(--font-sub);font-size:.6rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold-deep);margin:28px 0 12px;">Opening Hours</h5>
+          <div class="hours-grid">
+            <div class="hours-row"><span class="day">Monday – Friday</span><span class="time">10:00 – 20:00</span></div>
+            <div class="hours-row"><span class="day">Saturday</span><span class="time">09:00 – 21:00</span></div>
+            <div class="hours-row"><span class="day">Sunday</span><span class="time">10:00 – 18:00</span></div>
+            <div class="hours-row"><span class="day">Public Holidays</span><span class="time">11:00 – 17:00</span></div>
+          </div>
+          <div class="map-embed">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3771.5!2d72.8362!3d19.0548!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTnCsDAzJzE3LjMiTiA3MsKwNTAnMTAuMyJF!5e0!3m2!1sen!2sin!4v1620000000000" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Ruva Luxe Salon location"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</section><!-- END page-contact -->
+
+<!-- ══════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-logo-col">
+        <h3>Ruva</h3>
+        <p class="tagline">Luxe Salon</p>
+        <p>Mumbai's premier luxury salon, where artistry and indulgence come together for the discerning woman.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">&#9670;</a>
+          <a href="#" aria-label="Facebook">&#9670;</a>
+          <a href="#" aria-label="Pinterest">&#9670;</a>
+          <a href="#" aria-label="WhatsApp">&#9670;</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="#services" data-page="services">Hair Colour &amp; Style</a></li>
+          <li><a href="#services" data-page="services">Keratin Treatments</a></li>
+          <li><a href="#services" data-page="services">Nail Artistry</a></li>
+          <li><a href="#services" data-page="services">Skincare &amp; Facials</a></li>
+          <li><a href="#services" data-page="services">Bridal Packages</a></li>
+          <li><a href="#services" data-page="services">Gold Circle Membership</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Navigate</h5>
+        <ul>
+          <li><a href="#home" data-page="home">Home</a></li>
+          <li><a href="#services" data-page="services">Services</a></li>
+          <li><a href="#gallery" data-page="gallery">Gallery</a></li>
+          <li><a href="#contact" data-page="contact">Contact</a></li>
+          <li><a href="#" data-booking="true">Book Now</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <p>12, Silk House, Linking Road<br/>Bandra West, Mumbai 400050</p>
+        <p style="margin-top:12px;">+91 98765 43210</p>
+        <p>hello@ruvaluxe.com</p>
+        <p style="margin-top:12px;font-size:.8rem;color:var(--text-light);">Mon–Sat: 10:00–20:00<br/>Sun: 10:00–18:00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Ruva Luxe Salon. All rights reserved.</p>
+      <p style="color:var(--gold);font-family:var(--font-heading);font-style:italic;">Where Luxury Meets Beauty</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ══════════════════════════════════════════
+     BOOKING MODAL
+══════════════════════════════════════════ -->
+<div class="booking-modal" id="bookingModal" role="dialog" aria-modal="true" aria-label="Book an appointment">
+  <div class="booking-backdrop" id="bookingBackdrop"></div>
+  <div class="booking-panel">
+    <button class="booking-close-btn" id="bookingClose" aria-label="Close booking">✕</button>
+    <div class="booking-header">
+      <h3>Book Your Appointment</h3>
+      <div class="booking-steps">
+        <div class="booking-step-dot active" data-step="1"><div class="step-num">1</div><div class="step-label">Service</div></div>
+        <div class="booking-step-dot" data-step="2"><div class="step-num">2</div><div class="step-label">Stylist</div></div>
+        <div class="booking-step-dot" data-step="3"><div class="step-num">3</div><div class="step-label">Date &amp; Time</div></div>
+        <div class="booking-step-dot" data-step="4"><div class="step-num">4</div><div class="step-label">Details</div></div>
+        <div class="booking-step-dot" data-step="5"><div class="step-num">5</div><div class="step-label">Confirm</div></div>
+      </div>
+    </div>
+
+    <div class="booking-body">
+      <!-- Step 1: Service -->
+      <div class="booking-step-panel active" data-panel="1">
+        <h4 class="booking-step-title">Choose a Service</h4>
+        <p class="booking-step-sub">Select the service you'd like to book today.</p>
+        <div class="service-option-list">
+          <div class="service-option" data-service="Balayage &amp; Highlights"><span class="service-option-icon">✨</span><div><div class="service-option-name">Balayage &amp; Highlights</div><div class="service-option-meta">90–150 min · Hair Colour</div></div><span class="service-option-price">₹3,500+</span></div>
+          <div class="service-option" data-service="Signature Cut &amp; Blowout"><span class="service-option-icon">✂️</span><div><div class="service-option-name">Signature Cut &amp; Blowout</div><div class="service-option-meta">60–90 min · Hair</div></div><span class="service-option-price">₹1,800+</span></div>
+          <div class="service-option" data-service="Luxury Gel Manicure"><span class="service-option-icon">💅</span><div><div class="service-option-name">Luxury Gel Manicure</div><div class="service-option-meta">45–60 min · Nails</div></div><span class="service-option-price">₹900+</span></div>
+          <div class="service-option" data-service="Radiance Facial"><span class="service-option-icon">🌟</span><div><div class="service-option-name">Radiance Facial</div><div class="service-option-meta">90 min · Skincare</div></div><span class="service-option-price">₹2,800+</span></div>
+          <div class="service-option" data-service="Ruva Bridal Package"><span class="service-option-icon">👑</span><div><div class="service-option-name">Ruva Bridal Package</div><div class="service-option-meta">Full Day · Bridal</div></div><span class="service-option-price">₹18,000+</span></div>
+        </div>
+      </div>
+
+      <!-- Step 2: Stylist -->
+      <div class="booking-step-panel" data-panel="2">
+        <h4 class="booking-step-title">Choose Your Stylist</h4>
+        <p class="booking-step-sub">All our artists are expert-certified. Pick your favourite.</p>
+        <div class="stylist-grid">
+          <div class="stylist-card booking-stylist-card" data-stylist="Priya Sharma">
+            <img class="stylist-img" src="assets/images/stylist-1.png" alt="Priya Sharma"/>
+            <div class="stylist-info"><h4>Priya Sharma</h4><p>Senior Colour Specialist · 9 yrs exp</p><div class="stylist-tags"><span class="stylist-tag">Balayage</span><span class="stylist-tag">Keratin</span></div></div>
+          </div>
+          <div class="stylist-card booking-stylist-card" data-stylist="Anaya Patel">
+            <img class="stylist-img" src="assets/images/stylist-2.png" alt="Anaya Patel"/>
+            <div class="stylist-info"><h4>Anaya Patel</h4><p>Nail Artist &amp; Skin Therapist · 6 yrs exp</p><div class="stylist-tags"><span class="stylist-tag">Nail Art</span><span class="stylist-tag">Facials</span></div></div>
+          </div>
+          <div class="stylist-card booking-stylist-card" data-stylist="Meena Rao">
+            <div class="stylist-img" style="height:220px;background:linear-gradient(135deg,var(--espresso-mid),var(--espresso-dark));display:flex;align-items:center;justify-content:center;font-family:var(--font-heading);font-size:3rem;color:var(--gold-light);">M</div>
+            <div class="stylist-info"><h4>Meena Rao</h4><p>Bridal Specialist · 12 yrs exp</p><div class="stylist-tags"><span class="stylist-tag">Bridal</span><span class="stylist-tag">Makeup</span></div></div>
+          </div>
+          <div class="stylist-card booking-stylist-card" data-stylist="Any Available">
+            <div class="stylist-img" style="height:220px;background:linear-gradient(135deg,var(--gold-pale),var(--warm-white));display:flex;align-items:center;justify-content:center;font-family:var(--font-heading);font-size:2rem;color:var(--gold-deep);">✦</div>
+            <div class="stylist-info"><h4>Any Available</h4><p>Best match for your service</p><div class="stylist-tags"><span class="stylist-tag">Flexible</span></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 3: Date & Time -->
+      <div class="booking-step-panel" data-panel="3">
+        <h4 class="booking-step-title">Pick a Date &amp; Time</h4>
+        <p class="booking-step-sub">Select your preferred appointment slot.</p>
+        <p id="calMonthLabel" style="font-family:var(--font-heading);font-size:1.2rem;color:var(--gold-deep);margin-bottom:16px;text-align:center;"></p>
+        <div class="calendar-grid" id="calGrid">
+          <div class="cal-day-name">Su</div><div class="cal-day-name">Mo</div><div class="cal-day-name">Tu</div><div class="cal-day-name">We</div><div class="cal-day-name">Th</div><div class="cal-day-name">Fr</div><div class="cal-day-name">Sa</div>
+        </div>
+        <p style="font-family:var(--font-sub);font-size:.58rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-deep);margin-bottom:12px;">Available Times</p>
+        <div class="time-slots">
+          <div class="time-slot unavailable">10:00</div>
+          <div class="time-slot">10:30</div>
+          <div class="time-slot">11:00</div>
+          <div class="time-slot unavailable">11:30</div>
+          <div class="time-slot">12:00</div>
+          <div class="time-slot">12:30</div>
+          <div class="time-slot unavailable">13:00</div>
+          <div class="time-slot">14:00</div>
+          <div class="time-slot">14:30</div>
+          <div class="time-slot">15:00</div>
+          <div class="time-slot unavailable">15:30</div>
+          <div class="time-slot">16:00</div>
+          <div class="time-slot">16:30</div>
+          <div class="time-slot">17:00</div>
+          <div class="time-slot">17:30</div>
+          <div class="time-slot unavailable">18:00</div>
+        </div>
+      </div>
+
+      <!-- Step 4: Details -->
+      <div class="booking-step-panel" data-panel="4">
+        <h4 class="booking-step-title">Your Details</h4>
+        <p class="booking-step-sub">Almost done — just a few details and we're all set.</p>
+        <div class="form-group"><label for="bName">Full Name *</label><input id="bName" type="text" placeholder="Your full name" required/></div>
+        <div class="grid-2" style="gap:16px;">
+          <div class="form-group"><label for="bPhone">Phone Number *</label><input id="bPhone" type="tel" placeholder="+91 98000 00000" required/></div>
+          <div class="form-group"><label for="bEmail">Email Address</label><input id="bEmail" type="email" placeholder="you@email.com"/></div>
+        </div>
+        <div class="form-group"><label for="bNotes">Special Requests</label><textarea id="bNotes" placeholder="Any allergies, preferences, or special notes for your stylist…" rows="3"></textarea></div>
+      </div>
+
+      <!-- Step 5: Confirmation -->
+      <div class="booking-step-panel" data-panel="5">
+        <div class="confirm-animation">
+          <div class="confirm-circle">
+            <svg viewBox="0 0 48 48"><path d="M10 24l10 10 18-20"/></svg>
+          </div>
+          <h3>Booking Requested!</h3>
+          <p>We will confirm your appointment within 2 hours via phone or WhatsApp.</p>
+          <div class="confirm-ref"><div class="confirm-ref-label">Reference Number</div><div class="confirm-ref-num" id="bookingRef">RL-XXXXXX</div></div>
+        </div>
+        <div class="booking-summary">
+          <div class="summary-row"><span class="summary-label">Service</span><span class="summary-value" id="confService">—</span></div>
+          <div class="summary-row"><span class="summary-label">Stylist</span><span class="summary-value" id="confStylist">—</span></div>
+          <div class="summary-row"><span class="summary-label">Date</span><span class="summary-value" id="confDate">—</span></div>
+          <div class="summary-row"><span class="summary-label">Time</span><span class="summary-value" id="confTime">—</span></div>
+          <div class="summary-row"><span class="summary-label">Name</span><span class="summary-value" id="confName">—</span></div>
+        </div>
+      </div>
+    </div><!-- end booking-body -->
+
+    <div class="booking-footer">
+      <button class="btn btn-ghost" id="bookingPrev" style="visibility:hidden;">← Back</button>
+      <button class="btn btn-primary" id="bookingNext">Continue</button>
+    </div>
+  </div>
+</div>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Image lightbox">
+  <span class="lightbox-close" id="lightboxClose" aria-label="Close">✕</span>
+  <img class="lightbox-img" id="lightboxImg" src="" alt="Gallery image"/>
+</div>
+
+<script src="scripts/app.js"></script>
+<script src="scripts/booking.js"></script>
+<script src="scripts/gallery.js"></script>
+</body>
+</html>

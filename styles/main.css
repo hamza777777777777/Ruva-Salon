@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Lato:wght@300;400;700&family=Cinzel:wght@400;500&display=swap');
+
+:root {
+  --gold:          #C9A84C;
+  --gold-light:    #E5C97A;
+  --gold-deep:     #8B6914;
+  --gold-pale:     #F0E0B0;
+  --cream:         #FAF6EF;
+  --warm-white:    #F5F0E8;
+  --espresso:      #2C1A0E;
+  --espresso-dark: #1A1208;
+  --espresso-mid:  #3D2516;
+  --muted-rose:    #E8C4B8;
+  --rose-pale:     #F5E8E3;
+  --charcoal:      #4A3728;
+  --text-light:    #8C7665;
+  --white:         #FFFFFF;
+  --overlay:       rgba(28,14,6,0.68);
+  --font-heading:  'Cormorant Garamond', Georgia, serif;
+  --font-sub:      'Cinzel', serif;
+  --font-body:     'Lato', sans-serif;
+  --section-gap:   100px;
+  --container-max: 1280px;
+  --gutter:        40px;
+  --ease-luxe:     cubic-bezier(0.19,1,0.22,1);
+  --dur-mid:       0.4s;
+  --dur-slow:      0.7s;
+  --shadow-card:   0 4px 32px rgba(44,26,14,0.12);
+  --shadow-hover:  0 16px 48px rgba(44,26,14,0.22);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; overflow-x: hidden; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--cream);
+  color: var(--espresso);
+  line-height: 1.7;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+img { display: block; max-width: 100%; height: auto; }
+a { text-decoration: none; color: inherit; }
+ul, ol { list-style: none; }
+button { cursor: pointer; border: none; background: none; font-family: inherit; }
+
+h1,h2,h3,h4,h5,h6 { font-family: var(--font-heading); font-weight: 400; line-height: 1.15; color: var(--espresso); }
+h1 { font-size: clamp(2.8rem,6vw,5rem); }
+h2 { font-size: clamp(2rem,4vw,3.2rem); }
+h3 { font-size: clamp(1.5rem,3vw,2.2rem); }
+h4 { font-size: clamp(1.1rem,2vw,1.5rem); }
+p  { font-size: 1rem; line-height: 1.8; color: var(--charcoal); }
+
+.container { width:100%; max-width: var(--container-max); margin:0 auto; padding: 0 var(--gutter); }
+.section { padding: var(--section-gap) 0; }
+.section--dark { background: var(--espresso); }
+.section--dark h2,.section--dark h3,.section--dark h4 { color: var(--gold-light); }
+.section--dark p { color: var(--gold-pale); }
+.section--warm { background: var(--warm-white); }
+
+.gold-divider { display:flex; align-items:center; gap:16px; margin:14px 0 28px; }
+.gold-divider::before,.gold-divider::after { content:''; flex:1; height:1px; background:linear-gradient(to right,transparent,var(--gold),transparent); max-width:100px; }
+.gold-divider span { font-family:var(--font-sub); font-size:0.6rem; letter-spacing:0.3em; color:var(--gold); text-transform:uppercase; white-space:nowrap; }
+
+.section-label { display:block; font-family:var(--font-sub); font-size:0.6rem; letter-spacing:0.35em; text-transform:uppercase; color:var(--gold); margin-bottom:10px; }
+.text-center { text-align:center; }
+.text-gold { color:var(--gold); }
+.italic { font-style:italic; }
+
+.page-section { display:none; opacity:0; transform:translateY(12px); transition: opacity var(--dur-mid) var(--ease-luxe), transform var(--dur-mid) var(--ease-luxe); }
+.page-section.active { display:block; opacity:1; transform:translateY(0); }
+
+::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) {
+  animation-duration:0.25s; animation-timing-function:cubic-bezier(0.19,1,0.22,1);
+}
+
+.reveal { opacity:0; transform:translateY(28px); transition: opacity 0.7s var(--ease-luxe), transform 0.7s var(--ease-luxe); }
+.reveal.visible { opacity:1; transform:translateY(0); }
+.reveal-delay-1 { transition-delay:0.12s; }
+.reveal-delay-2 { transition-delay:0.24s; }
+.reveal-delay-3 { transition-delay:0.36s; }
+.reveal-delay-4 { transition-delay:0.48s; }
+
+.grid-2 { display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:center; }
+.grid-3 { display:grid; grid-template-columns:repeat(3,1fr); gap:32px; }
+.grid-4 { display:grid; grid-template-columns:repeat(4,1fr); gap:24px; }
+
+@media (max-width:1024px) {
+  :root { --gutter:24px; --section-gap:72px; }
+  .grid-4 { grid-template-columns:repeat(2,1fr); }
+}
+@media (max-width:768px) {
+  :root { --gutter:20px; --section-gap:56px; }
+  .grid-2,.grid-3 { grid-template-columns:1fr; }
+  .grid-4 { grid-template-columns:1fr 1fr; }
+}
+@media (max-width:480px) {
+  .grid-4 { grid-template-columns:1fr; }
+}
